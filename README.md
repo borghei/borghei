@@ -10,7 +10,7 @@ $ claude "who is amin?"
 
 The pins below are the things I made that you can actually use. Fork them, break them, tell me.
 
-[LinkedIn](https://www.linkedin.com/in/maborghei/) · [borghei.me](https://borghei.me/)
+[LinkedIn](https://www.linkedin.com/in/maborghei/) · [borghei.me](https://borghei.me/?utm_source=github&utm_medium=profile_readme&utm_campaign=github_profile)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/borghei/borghei/snake/github-contribution-grid-snake-dark.svg">
