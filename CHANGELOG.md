@@ -5,6 +5,14 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.3] - 2026-12-03
+
+### Changed
+
+- Rewrite the profile intro as a short Claude Code session in my own voice. Projects stay in the pinned repos,
+  where their numbers keep themselves up to date.
+- Show the contribution snake that the daily workflow already builds, with a dark-mode variant.
+
 ## [0.1.2] - 2026-08-14
 
 ### Fixed
